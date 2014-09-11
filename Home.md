@@ -22,7 +22,7 @@ mvn install -T2C
 `
 See more at release.sh
 
-##IDE
+#IDE
 
 ## IDEA
 * Just import maven project, the rest should work. Idea has a bug on Linux - it does not reads the env variables -- workaround: 
