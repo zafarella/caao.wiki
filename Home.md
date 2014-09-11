@@ -1,12 +1,12 @@
 Welcome to the caao wiki
 
-The project consists of the following structure
+Project structure follows
 
 ## Back-end
    The osgi based server. Original implementation were using knopflerfish for the runtime, however the runtime was lacking maven support, this is why the project migrated to Felix from Apache.
 
 ## Front-end
-  Android
+   Android
 
 ## Building instruction
 
