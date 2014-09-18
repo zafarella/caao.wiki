@@ -20,9 +20,7 @@ and do
 `
 mvn install -T2C
 `
-See more at release.sh
-
-#IDE
+or see more at release.sh
 
 ## IDEA
 * Just import maven project, the rest should work. Idea has a bug on Linux - it does not reads the env variables -- workaround: 
@@ -31,4 +29,4 @@ See more at release.sh
 ## Eclipse
 You will need:
 * Maven plugin
-* git client (if wanna commit for eclipse)
+* git client (if wanna commit from eclipse)
