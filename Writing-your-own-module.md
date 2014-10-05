@@ -1,18 +1,20 @@
-# Via maven
+There is two ways to make contribution to the server side. Either writing your own bundle according to OSGi spec or you can also add enhancements to existing code of the server. Writing module is the best way to contribute:
+
+# Using  maven
+Create skeleton of the bundle first. You can either copy structure from existing bundle or generate your own.
 
 Filter out from the list the Felix archetype:
 
 `
 mvn archetype:generate -Dfilter=osgi-archetype
 `
-
 assign the groups and package names. Now you have blank OSGi bundle.
 
 According to OSGi spec the bundle has to provide manifest file. You can define content of the manifest at pom.xml. Sample follows
 
 `
 <build>
-		<plugins>
+	<plugins>
 			<plugin>
 				<groupId>org.apache.felix</groupId>
 				<artifactId>maven-bundle-plugin</artifactId>
