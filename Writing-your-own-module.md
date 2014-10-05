@@ -12,7 +12,7 @@ assign the groups and package names. Now you have blank OSGi bundle.
 
 According to OSGi spec the bundle has to provide manifest file. You can define content of the manifest at pom.xml. Sample follows
 
-`
+```
 <build>
 	<plugins>
 			<plugin>
@@ -57,7 +57,7 @@ According to OSGi spec the bundle has to provide manifest file. You can define c
 			</plugin>
 		</plugins>
 	</build>
-` 
+```
 
 To get more details on manifest, headers and maven plugin please go to [Apache Felix Bundle Plugin for Maven](http://felix.apache.org/site/apache-felix-maven-bundle-plugin-bnd.html#ApacheFelixMavenBundlePlugin%2528BND%2529-defaultbehavior)
 
