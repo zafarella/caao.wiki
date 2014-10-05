@@ -6,7 +6,10 @@ Project structure follows
    The osgi based server. Original implementation were using knopflerfish for the runtime, however the runtime was lacking maven support, this is why the project migrated to Felix from Apache.
 
 ## Front-end
-   Android
+   System has two client/front-ends 
+   * Android
+   * Web based UI
+The purpose of android is the main client application. The web front-end assumed to be used from the tablet or desktop browser to provide more rich functionality.
 
 ## Building instruction
 
@@ -15,7 +18,6 @@ Check out the project using
 `
 git clone git@github.com:zafarella/caao.git
 `
-
 and do
 `
 mvn install -T2C
