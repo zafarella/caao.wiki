@@ -1,1 +1,1 @@
-Please see contributors guide.
+Please see [contributors guide](https://github.com/zafarella/caao/wiki/Contributors-guide).
