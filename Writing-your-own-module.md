@@ -73,6 +73,7 @@ Now, when you have the skeleton project let's continue on the parts you will nee
 within the server.
 
 ## Writing code
-:TODO
+With generated artifact you will have an `Activator` class which will extend `BundleActivator`.
+The functionality 
 ## Testing
 :TODO

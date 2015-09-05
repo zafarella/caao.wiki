@@ -1,4 +1,5 @@
-I am flattered you would like to contribute to the project. Before we can proceed I want you to get familiar with few things listed below.
+I am flattered you would like to contribute to the project. 
+Before we can proceed I want you to get familiar with few things listed below.
 
 ### Branching model
 

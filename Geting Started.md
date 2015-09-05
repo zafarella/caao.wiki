@@ -3,7 +3,8 @@
 Project structure follows
 
 ## Back-end
-   The osgi based server. Original implementation were using knopflerfish for the runtime, however the runtime was lacking maven support, this is why the project migrated to Felix from Apache.
+   The osgi based server. Original implementation were using knopflerfish for the runtime, but later have been migrated to 
+   Felix from Apache.
 
 ## Front-end
    System has two client/front-ends 
