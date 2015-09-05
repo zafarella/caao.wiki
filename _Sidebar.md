@@ -1,6 +1,6 @@
-* [Home](wiki)
+* [Home]()
 * [Getting Started] (wiki/Geting-Started)
-* [Developers guide] (wiki/Contributors guide)
+* [Developers guide] (wiki/Contributors-guide)
   * [Developing server side] (wiki/Writing-your-own-module)
   * [Android client] (wiki/Android-app-dev-guide)
   * [GUI of the CAAO] (wiki/Running-GUI)
