@@ -6,5 +6,4 @@
   * [GUI of the project] (Running-GUI)
 * [Data collection from sensors] ()
 * [FAQ](faq)
-
 * [Users guide] (user-guide)
