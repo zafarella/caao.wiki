@@ -1,4 +1,4 @@
-* [Home]()
+* [Home](#)
 * [Getting Started] (wiki/Geting-Started)
 * [Developers guide] (wiki/Contributors-guide)
   * [Developing server side] (wiki/Writing-your-own-module)
