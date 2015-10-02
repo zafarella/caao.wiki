@@ -1,5 +1,6 @@
 * [Home](Home)
 * [Getting Started] (Geting-Started)
+* [Setting up developer workstation] (Set-up-developer-work-station)
 * [Developers guide] (Contributors-guide)
   * [Developing server side] (Writing-your-own-module)
   * [Running server side in docker](Running-OSGi-container-with-Docker)
