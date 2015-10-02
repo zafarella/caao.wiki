@@ -2,6 +2,7 @@
 * [Getting Started] (Geting-Started)
 * [Developers guide] (Contributors-guide)
   * [Developing server side] (Writing-your-own-module)
+  * [Running server side in docker](Running-OSGi-container-with-Docker)
   * [Android client] (Android-app-dev-guide)
   * [GUI of the project] (Running-GUI)
 * [Data collection from sensors] ()
