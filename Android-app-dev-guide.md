@@ -2,9 +2,7 @@ The app doesn't have anything complicated. It is localized into 4 languages (ple
  There is two projects for Android, one the app and second is for tests. There is gradle support branch which should merge test and the app in one folder.
 
 
-If you need some libraries 
--> http://www.appbrain.com/stats/libraries
--> https://android-arsenal.com/
--> 
+For android libraries look at
+* http://www.appbrain.com/stats/libraries
+* https://android-arsenal.com 
 
-TODO: finish it.
