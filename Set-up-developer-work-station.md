@@ -1,10 +1,9 @@
 To build the project you will need following tools installed on your machine:
-###OS-X
 
-* [JDK 7/8]() `brew cask install java`
-* [maven](https://maven.apache.org/) `brew install mvn`
-* [gradle] (https://gradle.org/) `brew install gradle`
-* [android SDK](https://developer.android.com/sdk/index.html) `brew install android-sdk`
+* [JDK 7/8]() 8 is better
+* [maven](https://maven.apache.org/)
+* [gradle] (https://gradle.org/)
+* [android SDK](https://developer.android.com/sdk/index.html)
 
 ### Linux
 ```bash
@@ -16,6 +15,15 @@ sudo apt-get install gradle-2.5
 sudo add-apt-repository ppa:paolorotolo/android-studio
 sudo apt-get update
 sudo apt-get install android-studio
+```
+
+###OS-X
+
+```bash
+brew cask install java
+brew install mvn
+brew install gradle
+brew install android-sdk
 ```
 
 ### Windows
