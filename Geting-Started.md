@@ -2,6 +2,19 @@
 
 Project structure follows
 
+```
+├── android
+│   └── caao-android-app  --> the android client (uses gradle)
+├── databases             --> database related files       
+│   ├── caao_mysql
+│   └── cassandra
+├── front-end             --> the front-end
+│   └── caao-vaadin-front-end
+└── osgi                  --> the OSGi bundle and test project for it
+    ├── CAAOOSGiBundle
+    └── OSGiBundleTest
+```
+
 ## Back-end
    The osgi based server. Original implementation were using knopflerfish for the runtime, but later have been migrated to 
    Felix from Apache.
